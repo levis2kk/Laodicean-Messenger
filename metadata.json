@@ -1,0 +1,8 @@
+{
+  "name": "Laodicean Messenger ",
+  "description": "Mobile-first newsroom tracker that monitors the live jw.org RSS feed and sends push notifications when new articles are published.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

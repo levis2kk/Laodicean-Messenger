@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="JW Newsroom Tracker">
+  <rect width="512" height="512" rx="108" fill="#2E5B88"/>
+  <rect x="108" y="108" width="296" height="296" rx="28" fill="none" stroke="#FFFFFF" stroke-width="26"/>
+  <line x1="164" y1="196" x2="348" y2="196" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round"/>
+  <line x1="164" y1="264" x2="348" y2="264" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" opacity="0.92"/>
+  <line x1="164" y1="326" x2="268" y2="326" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" opacity="0.92"/>
+  <circle cx="332" cy="326" r="18" fill="#E6EEF6"/>
+</svg>
